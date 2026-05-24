@@ -97,10 +97,10 @@ initTrackingSocket(io);
 
 const PORT = process.env.PORT || 5000;
 server.listen(PORT, () => {
-  console.log(`\n🚀 LogisticsPro Server running on port ${PORT}`);
-  console.log(`📡 Environment: ${process.env.NODE_ENV}`);
-  console.log(`🔗 API: http://localhost:${PORT}/api`);
-  console.log(`💚 Health: http://localhost:${PORT}/api/health\n`);
+  console.log(`\n LogisticsPro Server running on port ${PORT}`);
+  console.log(` Environment: ${process.env.NODE_ENV}`);
+  console.log(` API: http://localhost:${PORT}/api`);
+  console.log(` Health: http://localhost:${PORT}/api/health\n`);
 });
 
 module.exports = { app, server };
